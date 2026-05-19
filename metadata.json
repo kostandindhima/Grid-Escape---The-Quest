@@ -1,0 +1,8 @@
+{
+  "name": "Grid Escape: The Quest",
+  "description": "A 2D strategy game where you navigate a perilous grid, fight enemies, and collect items to reach your destination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
